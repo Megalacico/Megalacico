@@ -53,6 +53,7 @@ Estudiante de **Ciencia de la Computación en la UPC** (Lima, Perú). Desarrollo
 ## Contacto
 
 <a href="mailto:nicolasquillaos@gmail.com"><img src="https://img.shields.io/badge/Correo-nicolasquillaos%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Correo: nicolasquillaos@gmail.com" /></a>
+<a href="https://www.linkedin.com/in/matt-silva-66011b376/"><img src="https://img.shields.io/badge/LinkedIn-Matt_Silva-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn: Matt Silva" /></a>
 
 ## Estadísticas
 
